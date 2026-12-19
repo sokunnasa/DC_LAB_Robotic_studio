@@ -1,6 +1,38 @@
-# DC_LAB_Robotic_studio
-An offline local host web that let everyone experiment and do simulation with robotic ( more focusing on robot arm ) 
-This is a collaboration between me and my friend Sokthearith but we make our own distinct version of our own 
-You guys can check his project out:
-His git profile : https://github.com/Sokthearith
-Similar project : https://github.com/Sokthearith
+# DC LAB Robotic Studio
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+**DC LAB Robotic Studio** is an offline, locally hosted web platform for experimenting with and simulating robotics, with a focus on robotic arms.
+
+The goal is to provide an approachable environment where students, makers, and developers can explore robotic concepts without relying on an internet connection.
+
+## Project Goals
+
+- Create an offline-first robotics experiment and simulation environment
+- Focus initially on robotic arm concepts and movements
+- Make learning and experimentation accessible through a browser-based interface
+- Support future local extensions and contributions
+
+## Project Status
+
+This project is in an early stage. Core application files and detailed installation instructions have not been published yet.
+
+## Collaboration
+
+This project is developed collaboratively with [Sokthearith](https://github.com/Sokthearith). Each repository contains its own distinct version of the idea.
+
+- **Creator:** [sokunnasa](https://github.com/sokunnasa)
+- **Collaborator:** [Sokthearith](https://github.com/Sokthearith)
+- **Related project:** [Sokthearith](https://github.com/Sokthearith)
+
+## Getting Started
+
+No runnable source code or build instructions are available in the repository at this stage. Setup and usage documentation will be added as the application is developed.
+
+## Contributing
+
+Contributions are welcome once the core project structure is available. Until then, feel free to use the repository discussions or issues to share ideas, feedback, or feature suggestions.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
