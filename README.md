@@ -23,7 +23,7 @@ This project is developed collaboratively with [Sokthearith](https://github.com/
 
 - **Creator:** [sokunnasa](https://github.com/sokunnasa)
 - **Collaborator:** [Sokthearith](https://github.com/Sokthearith)
-- **Related project:** [Sokthearith](https://github.com/Sokthearith)
+- **Related project:** [Robotic Simulator](https://github.com/Sokthearith/Robotic_Simulator)
 
 ## Getting Started
 
