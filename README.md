@@ -6,7 +6,7 @@
 
 **Current release:** Studio 10.1 includes an interactive timeline and multi-stop pick-and-place programs. The DCLabRobot 0.7.0 Arduino library is optional. You do not need a board or motors for the examples below.
 
-[Download Studio 10.1](Latest/DC_Lab_Robotic_Studio_10.1.zip) · [Arduino library 0.7.0](library%20legacy/DCLabRobot-0.7.0.zip) · [Release history and legacy downloads](History.html)
+[Download Studio 10.1](Latest/DC_Lab_Robotic_Studio_10.1.zip) · [Arduino library 0.7.0](library%20legacy/DCLabRobot-0.7.0.zip) · [Release history and legacy downloads](DC_LAB_Version_History.md)
 
 [![Studio 10.1 preview: a six-axis arm carries the teal block toward Inspection. The orange playhead marks transfer two of three.](images/timeline.png)](images/timeline.png)
 
